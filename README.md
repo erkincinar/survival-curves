@@ -1,6 +1,6 @@
 # Survival Analysis & Curves Application
 
-A client-side web application for performing survival analysis and generating Kaplan-Meier curves from patient data.
+A client-side web application for performing survival analysis and generating Kaplan-Meier curves with advanced graph options from patient data.
 
 ## Getting Started Locally
 
