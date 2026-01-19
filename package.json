@@ -1,0 +1,21 @@
+{
+  "name": "survival-analysis-app",
+  "version": "1.0.0",
+  "description": "A client-side survival analysis application with Kaplan-Meier curves.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -o -c-1",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "survival-analysis",
+    "kaplan-meier",
+    "statistics",
+    "medical-research"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
